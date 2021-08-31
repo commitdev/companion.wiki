@@ -1,1 +1,1 @@
-Welcome to the companion wiki!
+Welcome to the Companion wiki!
